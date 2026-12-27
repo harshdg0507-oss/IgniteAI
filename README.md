@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # IgniteAI – Augmented Reality Video Project
 
 ## 📌 Project Overview
@@ -147,3 +148,7 @@ Check your display resolution and webcam availability.
 ---
 
 *IgniteAI – Exploring Augmented Reality through Python and Computer Vision.*
+=======
+# IgniteAI
+Python-based Augmented Reality Video Project
+>>>>>>> c50227cb11a231d737cba2a6f9ae9275a533e3ce
